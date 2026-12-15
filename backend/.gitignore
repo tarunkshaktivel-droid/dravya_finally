@@ -1,0 +1,21 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Jupyter & local dataset
+.ipynb_checkpoints/
+dataset/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
